@@ -1,0 +1,22 @@
+
+/* Style for the error label we added in Login.fxml */
+.error-label {
+    -fx-text-fill: #D8000C; /* A dark red color */
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Make default buttons look a bit better */
+.button {
+    -fx-font-size: 14px;
+}
+
+.button:default {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button:default:hover {
+    -fx-background-color: #0056b3;
+}
